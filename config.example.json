@@ -1,0 +1,45 @@
+{
+  "statusTeams": "🍽️ Em horário de almoço. Retorno em 1 hora.",
+  "mensagemSaida": "Pessoal, estou em horário de almoço. Retorno em 1 hora!",
+  "mensagemRetorno": "Retornei do horário de almoço e já estou disponível.",
+  "fluxos": [
+    {
+      "nome": "Cliente",
+      "flowUrl": "https://SUA_URL_WEBHOOK_ALMOCO_CLIENTE_AQUI",
+      "destinatarios": [
+        "usuario@cliente.com",
+        "gestor@cliente.com"
+      ]
+    },
+    {
+      "nome": "Equipe Interna",
+      "flowUrl": "https://SUA_URL_WEBHOOK_ALMOCO_EQUIPE_AQUI",
+      "destinatarios": [
+        "colega1@suaempresa.com",
+        "colega2@suaempresa.com"
+      ]
+    }
+  ],
+  "encerramento": {
+    "statusTeams": "🌙 Expediente encerrado por hoje. Retorno amanhã a partir das 09h!",
+    "mensagem": "Pessoal, encerrando o expediente por hoje. Até amanhã a partir das 09h, bom descanso a todos!",
+    "fluxos": [
+      {
+        "nome": "Cliente",
+        "flowUrl": "https://SUA_URL_WEBHOOK_ENCERRAMENTO_CLIENTE_AQUI",
+        "destinatarios": [
+          "usuario@cliente.com",
+          "gestor@cliente.com"
+        ]
+      },
+      {
+        "nome": "Equipe Interna",
+        "flowUrl": "https://SUA_URL_WEBHOOK_ENCERRAMENTO_EQUIPE_AQUI",
+        "destinatarios": [
+          "colega1@suaempresa.com",
+          "colega2@suaempresa.com"
+        ]
+      }
+    ]
+  }
+}

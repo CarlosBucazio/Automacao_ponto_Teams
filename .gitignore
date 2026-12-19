@@ -1,0 +1,8 @@
+# Arquivos de configuração com dados reais (webhook, e-mails, nomes)
+config.json
+.env
+
+# Logs e arquivos temporários
+*.log
+.DS_Store
+Thumbs.db
